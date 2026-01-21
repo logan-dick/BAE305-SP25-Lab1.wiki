@@ -1,0 +1,1 @@
+The goal of this lab is to solidify our understanding of how to operate various pieces of lab equipment. 
