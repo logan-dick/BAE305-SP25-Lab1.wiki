@@ -5,7 +5,7 @@
 
 *Schematic of the function generator connected to a 10 kOhm resistor along with either oscilloscope or DMM*
 
-<img alt=:OscopeCountingSquares" src="https://github.com/user-attachments/assets/3138ed45-db28-45d6-a28b-ee3418d0f617" />
+<img alt="OscopeCountingSquares" src="https://github.com/user-attachments/assets/3138ed45-db28-45d6-a28b-ee3418d0f617" />
 
 *Oscilloscope Labeled with How Squares Were Counted*
 
