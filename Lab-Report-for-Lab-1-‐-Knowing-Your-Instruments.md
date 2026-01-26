@@ -7,7 +7,7 @@
 
 <img alt="OscopeCountingSquares" src="https://github.com/user-attachments/assets/3138ed45-db28-45d6-a28b-ee3418d0f617" />
 
-*Oscilloscope Labeled with How Squares Were Counted*
+*Oscilloscope labeled with how squares were counted*
 
 
 </p><p>GitHub setup was completed by creating a public repository named <code inline="">BAE305-SP25-Lab1</code>. After initializing the README, a Wiki page was created, and this lab report was formatted for GitHub using ChatGPT.</p><hr><h2>Test Procedures</h2><ol><li><p>Measure resistance by connecting the DMM leads to each resistor, one at a time.</p></li><li><p>Determine capacitor tolerances using the letter/number codes and capacitor chart.</p></li><li><p>Press the yellow button on the DMM while in resistance mode to measure capacitance.</p></li><li><p>Measure capacitance by connecting the DMM leads across each capacitor.</p></li><li><p>Measure DC voltage by connecting the DMM and a 10 kΩ resistor to the DC power supply outputs.</p></li><li><p>Connect the function generator to the oscilloscope using a resistor.</p></li><li><p>Measure amplitude and frequency on the oscilloscope using multiple methods.</p></li><li><p>Measure amplitude and frequency using the DMM after disconnecting the oscilloscope.</p></li></ol><hr><h2>Results</h2><h3>
