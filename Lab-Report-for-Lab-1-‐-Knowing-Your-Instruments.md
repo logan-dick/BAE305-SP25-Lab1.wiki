@@ -4,6 +4,19 @@
 <img width="620" height="92" alt="ResistorValuesChart" src="https://github.com/user-attachments/assets/866ad98a-719f-4486-bad7-fcf026ff9e99" />
 
 *Table 1. Resistor Values*
+
+<img width="618" height="112" alt="CapacitorValuesChart" src="https://github.com/user-attachments/assets/19ecd8a5-2fa3-44a3-8b8b-2e636f7d3e93" />
+
+*Table 2. Capacitor Values*
+
+<img width="618" height="73" alt="DCPowerSupplyVoltagesChart" src="https://github.com/user-attachments/assets/39896241-cf4f-40d1-bed6-4f1de12a543e" />
+
+*Table 3. Voltages from 3 Different DC Power Supply Outputs
+
+<img width="273" height="92" alt="AmplitudeandFrequencyMethodsChart" src="https://github.com/user-attachments/assets/84935a62-8d22-477c-b9b6-1955ee3fd9fe" />
+
+*Table 4. Methods of Measuring Amplitude and Frequency from Function Generator*
+
 <hr><h2>Discussion</h2><p>When used correctly, the instruments generally agreed with one another. The measured resistance, capacitance, and DC power supply values were close to their expected values, with small discrepancies explained by component tolerances and measurement limitations.</p><p>For the function generator measurements, the oscilloscope produced consistent amplitude and frequency values that closely matched the generator settings. Initially, the DMM displayed an incorrect amplitude because it was set to DC mode instead of AC mode. After correcting this, the DMM measured an amplitude of 7.07 V, which still differed from the oscilloscope reading. This demonstrated that a DMM reports RMS voltage rather than peak amplitude, making it less suitable for amplitude measurements compared to an oscilloscope.</p><p>This lab emphasized the importance of selecting the appropriate instrument and measurement mode for the quantity being measured.</p><hr><h2>Conclusion</h2><p>The purpose of this lab was to become familiar with the basic electronic instruments used in DC circuits and to verify their measurements through hands-on testing. Measurements of resistance, capacitance, DC voltage, and AC signals were performed using a DMM, oscilloscope, function generator, and DC power supply. Overall, the instruments produced values consistent with expectations when used correctly, and discrepancies were attributed to instrument limitations or incorrect settings. This lab improved understanding of proper instrument selection and usage for electrical measurements.</p></body></html><!--EndFragment-->
 </body>
 </html>
