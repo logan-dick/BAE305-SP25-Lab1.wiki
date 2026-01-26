@@ -11,7 +11,7 @@
 
 <img width="618" height="73" alt="DCPowerSupplyVoltagesChart" src="https://github.com/user-attachments/assets/39896241-cf4f-40d1-bed6-4f1de12a543e" />
 
-*Table 3. Voltages from 3 Different DC Power Supply Outputs
+*Table 3. Voltages from 3 Different DC Power Supply Outputs*
 
 <img width="273" height="92" alt="AmplitudeandFrequencyMethodsChart" src="https://github.com/user-attachments/assets/84935a62-8d22-477c-b9b6-1955ee3fd9fe" />
 
